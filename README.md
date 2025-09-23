@@ -22,11 +22,7 @@ The project centers on designing, implementing, and testing a **One Pedal Contro
 
 ## Repository Organization
 
-- `/models` — Simulink and Stateflow models
-- `/codegen` — Auto-generated code
-- `/arduino` — Arduino-specific code and deployment scripts
-- `/docs` — Documentation, requirements, and notes
-- `/test` — Test cases and HIL setups
+You will find in each folder the work done for each step of the design and development, complete with full blown reports.
 
 ## Disclaimer
 
